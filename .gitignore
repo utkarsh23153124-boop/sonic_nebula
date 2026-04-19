@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.env
+
+# Node
+node_modules/
+dist/
+build/
+npm-debug.log
+.DS_Store
+
+# Project specific
+static_output/
